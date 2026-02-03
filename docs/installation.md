@@ -1,22 +1,6 @@
 # telaude Installation Guide
 
-> Claude Code reads this file and walks you through setup interactively.
-
-## For Humans
-
-Clone this project, open Claude Code in the telaude directory, and say:
-
-```
-set up https://github.com/kdhfred/telaude
-```
-
-That's it. The rest below is for Claude Code to read — you can skip it.
-
----
-
-## For Claude
-
-When the user asks to set up telaude, follow the steps below in order. Ask the user necessary questions at each step and create files based on their responses.
+When the user asks to set up telaude, follow the steps below **in order**. Complete each step before moving to the next. Ask the user necessary questions at each step and create files based on their responses.
 
 ### Step 0: Check Prerequisites
 
