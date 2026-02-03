@@ -33,7 +33,7 @@ Control Claude Code CLI remotely through Telegram. Write code, edit files, run t
 Clone this project, open Claude Code in the telaude directory, and say:
 
 ```
-set up telaude
+set up https://github.com/kdhfred/telaude
 ```
 
 Claude Code will read the [installation guide](docs/installation.md) and walk you through the entire setup interactively.

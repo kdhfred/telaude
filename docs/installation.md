@@ -7,7 +7,7 @@
 Clone this project, open Claude Code in the telaude directory, and say:
 
 ```
-set up telaude
+set up https://github.com/kdhfred/telaude
 ```
 
 That's it. The rest below is for Claude Code to read — you can skip it.
